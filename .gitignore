@@ -135,6 +135,10 @@ celerybeat.pid
 *.sage.py
 
 # Environments
+<<<<<<< HEAD
+=======
+.env
+>>>>>>> a1e5ac91640d455eb0a72c346677de83a20e8714
 .envrc
 .venv
 env/
